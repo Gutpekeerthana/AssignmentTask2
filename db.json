@@ -1,0 +1,25 @@
+{
+  "employees": [
+    {
+      "id": "2",
+      "name": "keerthana",
+      "email": "keerthana@gmail.com",
+      "department": "HR",
+      "salary": 50000
+    },
+    {
+      "id": "3",
+      "name": "Nikitha",
+      "email": "Nikitha@gmail.com",
+      "department": "java developer",
+      "salary": 80000
+    },
+    {
+      "id": 0,
+      "name": "arshitha",
+      "email": "arshitha@gmail.com",
+      "department": "Full stack developer",
+      "salary": 895000
+    }
+  ]
+}
